@@ -15,36 +15,36 @@ Similarly, if looking for a business, try a few options. For example, if searchi
 
 ## Creating Contacts
 
-When creating a new Contact, Salesforce will automatically create a corresponding Account that connects donations, membership gifts and other transactions to the personal record. Always create and edit new Contacts rather than the corresponding Account. Business and organizational records are an exception; see “Creating Accounts,” below.
+When creating a new Contact, Salesforce will automatically create a corresponding Account that connects donations, membership gifts and other transactions to the personal record. Always create and edit new Contacts rather than the corresponding Account. Business and organizational records are an exception; see “Creating Accounts,” below.1. 
 
 1. Click the ‘Contacts’ tab in the top navigation bar
-#. Click the ‘New’ button
-#. Enter the following information:
-    #. First Name
-    #. Last Name
-    #. Phone number (enter into ‘Home’ unless mobile or work are specified)
-    #. Select the appropriate ‘Preferred Phone’ from the dropdown menu (select the category for the phone number that you entered)
-    #. Email address (enter into ‘Personal’ unless alternate or work are specified)
-    #. Select the appropriate “Preferred Email’ from the dropdown menu (select the category for the email address that you entered)
-    #. Primary Street (see “[Appendix A: Address Normalization](https://github.com/tilthalliance/salesforce/wiki/Appendix-A:-Address-Normalization)”)
-    #. Primary City
-    #. Primary State
-    #. Primary Zip
-#. Scroll to the top of the page and click the ‘Save’ button
-#. Review that Salesforce automatically created
-    #. Account record with the individual’s name
-    #. Household record
+2. Click the ‘New’ button
+3. Enter the following information:
+    1. First Name
+    2. Last Name
+    3. Phone number (enter into ‘Home’ unless mobile or work are specified)
+    4. Select the appropriate ‘Preferred Phone’ from the dropdown menu (select the category for the phone number that you entered)
+    5. Email address (enter into ‘Personal’ unless alternate or work are specified)
+    6. Select the appropriate “Preferred Email’ from the dropdown menu (select the category for the email address that you entered)
+    7. Primary Street (see “[Appendix A: Address Normalization](https://github.com/tilthalliance/salesforce/wiki/Appendix-A:-Address-Normalization)”)
+    8. Primary City
+    9. Primary State
+    10. Primary Zip
+4. Scroll to the top of the page and click the ‘Save’ button
+5. Review that Salesforce automatically created
+    1. Account record with the individual’s name
+    2. Household record
 
 ### Add Household Members
 
 To add a second person, such as a spouse or child, to the Household
 
-1) Go to the first person’s record and click on Household link
-2) Type the contact's name in the "Find a contact or add a new contact to the household" search field
-  a) If the contact has an existing record in Salesforce, use the (+) button to add them to the household
-  b) If the contact does not have an existing record in Salesforce, click "New Contact" to create a new record
-3) For children and other household members who should not be listed as addressees, check all three boxes under "Exclude from" (Household Name, Formal Greeting, Informal Greeting)
-3) Click Save
+1. Go to the first person’s record and click on Household link
+2. Type the contact's name in the "Find a contact or add a new contact to the household" search field
+    1. If the contact has an existing record in Salesforce, use the (+) button to add them to the household
+    2. If the contact does not have an existing record in Salesforce, click "New Contact" to create a new record
+3. For children and other household members who should not be listed as addressees, check all three boxes under "Exclude from" (Household Name, Formal Greeting, Informal Greeting)
+4. Click Save
 
 ADD CONTACT TO EXISTING ORGANIZATION
 This is only for contacts who should be affiliated exclusively with a business – i.e. they aren’t an individual donor
