@@ -4,7 +4,7 @@ This guide outlines entering new Contacts and Accounts into Salesforce, which re
 
 ## Searching for records
 
-The first step in creating a record in Salesforce is always to search for existing records. This reduces duplication and helps maintain data integrety. Search in multiple ways (e.g. full name, nickname, email address) to identify potential matches before entering a new record. Search for contacts and organization using the global search at the top of any Salesforce page, using an asterisk / * /  as a wildcard extension.
+The first step in creating a record in Salesforce is always to search for existing records. This reduces duplication and helps maintain data integrety. Search in multiple ways (e.g. full name, nickname, email address) to identify potential matches before entering a new record. Search for contacts and organization using the global search at the top of any Salesforce page, using an asterisk * as a wildcard extension.
 For example, if searching for a contact or organization named Jennifer Crouch, you might type: “Jen* Crouch” which could pull:
 
 * Jen Crouch
