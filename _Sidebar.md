@@ -1,5 +1,5 @@
 **Adding and Editing Records**
-* [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Adding-Contacts-and-Accounts)
+* [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts)
 
 **Additional Information**
 * [NPSP Account Model](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model)
