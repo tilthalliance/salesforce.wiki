@@ -17,7 +17,7 @@ Similarly, if looking for a business, try a few options. For example, if searchi
 
 When creating a new Contact, Salesforce will automatically create a corresponding Account that connects donations, membership gifts and other transactions to the personal record. Always create and edit new Contacts rather than the corresponding Account. Business and organizational records are an exception; see “Creating Accounts,” below.
 
-1. Click the ‘Contacts’ tab in the top navigation bar
+#. Click the ‘Contacts’ tab in the top navigation bar
 #. Click the ‘New’ button
 #. Enter the following information:
     #. First Name
@@ -43,7 +43,7 @@ To add a second person, such as a spouse or child, to the Household
 2) Type the contact's name in the "Find a contact or add a new contact to the household" search field
   a) If the contact has an existing record in Salesforce, use the (+) button to add them to the household
   b) If the contact does not have an existing record in Salesforce, click "New Contact" to create a new record
-3) For children and other household members who should not be listed as addressees, check all three boxes under "Exclude from"" (Household Name, Formal Greeting, Informal Greeting)
+3) For children and other household members who should not be listed as addressees, check all three boxes under "Exclude from" (Household Name, Formal Greeting, Informal Greeting)
 3) Click Save
 
 ADD CONTACT TO EXISTING ORGANIZATION
@@ -64,9 +64,9 @@ For Role, type Employee
 Save
 
  
-CREATING ORGANIZATIONS
+## Creating Accounts
 
-ADD NEW ORGANIZATION
+### Add new Account
 Click the ‘Organization’ tab in the top navigation bar
 Click the ‘New’ button
 Type Organization name
@@ -76,7 +76,7 @@ In Description, type any alternative name that the business might be known as
 Add address and website (do not put personalized phone numbers or emails here – that goes in contact info)
 If there’s a contact who should be added to the organization or affiliated with the organization, see “Add contact to Existing Organization” or “Affiliate Contact to Existing Organization.”
 
-CHANGE EXISTING ORGANIZATIONS
+### Edit existing Accounts
 Go to contact record
 Hover over the Organization name and double click on the pencil
 A search bar pops up – you can search for the correct organization and select
@@ -85,6 +85,3 @@ OR:
 Delete existing organization name
 Save
 The contact name will automatically become the contact name
-
-Appendix A: Address Normalization
-Enter street address on one line, omitting commas and periods e.g. “4649 Sunnyside Ave N Suite 100”, NOT “4649 Sunnyside Ave. N., Ste. 100”
