@@ -1,3 +1,6 @@
+**Salesforce Basics**
+* [Glossary]
+
 **Adding and Editing Records**
 * [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts)
 
