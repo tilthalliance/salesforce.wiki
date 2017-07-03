@@ -17,7 +17,7 @@ Similarly, if looking for a business, try a few options. For example, if searchi
 
 When creating a new Contact, Salesforce will automatically create a corresponding Account that connects donations, membership gifts and other transactions to the personal record. Always create and edit new Contacts rather than the corresponding Account. Business and organizational records are an exception; see “Creating Accounts,” below.
 
-#. Click the ‘Contacts’ tab in the top navigation bar
+1. Click the ‘Contacts’ tab in the top navigation bar
 #. Click the ‘New’ button
 #. Enter the following information:
     #. First Name
@@ -26,7 +26,7 @@ When creating a new Contact, Salesforce will automatically create a correspondin
     #. Select the appropriate ‘Preferred Phone’ from the dropdown menu (select the category for the phone number that you entered)
     #. Email address (enter into ‘Personal’ unless alternate or work are specified)
     #. Select the appropriate “Preferred Email’ from the dropdown menu (select the category for the email address that you entered)
-    #. Primary Street (see “Appendix A: Address Normalization”)
+    #. Primary Street (see “[Appendix A: Address Normalization](https://github.com/tilthalliance/salesforce/wiki/Appendix-A:-Address-Normalization)”)
     #. Primary City
     #. Primary State
     #. Primary Zip
