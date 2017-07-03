@@ -1,8 +1,6 @@
-# Adding Contacts and Accounts
-
 This guide outlines entering new Contacts and Accounts into Salesforce, which represent people and organizations that have a relationship with Tilth Alliance. Note that Tilth Alliance uses the Nonprofit Success Pack (NPSP) with a One-to-One account model. This data structure means that objects are linked in a specific way that may differ from other Salesforce instances that may be aware of.
 
-## Searching for records
+## Global Search
 
 The first step in creating a record in Salesforce is always to search for existing records. This reduces duplication and helps maintain data integrety. Search in multiple ways (e.g. full name, nickname, email address) to identify potential matches before entering a new record. Search for contacts and organization using the global search at the top of any Salesforce page, using an asterisk * as a wildcard extension.
 For example, if searching for a contact or organization named Jennifer Crouch, you might type: “Jen* Crouch” which could pull:
@@ -13,9 +11,11 @@ For example, if searching for a contact or organization named Jennifer Crouch, y
 
 Similarly, if looking for a business, try a few options. For example, if searching for Bainbridge Graduate Institute, you might try: “BGI” or “Bainbridge Grad*”
 
-## Creating Contacts
+## Contacts
 
-When creating a new Contact, Salesforce will automatically create a corresponding Account that connects donations, membership gifts and other transactions to the personal record. Always create and edit new Contacts rather than the corresponding Account. Business and organizational records are an exception; see “Creating Accounts,” below.1. 
+Each Contact in Salesforce represents an individual person. Contacts have a corresponding Account that is Salesforce's way of connecting donations, membership gifts and other transactions to the personal record. _Always create and edit new Contacts rather than the corresponding Account record._
+
+### Add new contact 
 
 1. Click the ‘Contacts’ tab in the top navigation bar
 2. Click the ‘New’ button
@@ -37,7 +37,7 @@ When creating a new Contact, Salesforce will automatically create a correspondin
 
 ### Add Household Members
 
-To add a second person, such as a spouse or child, to the Household
+To add a second person, such as a spouse or child, to the Household:
 
 1. Go to the first person’s record and click on Household link
 2. Type the contact's name in the "Find a contact or add a new contact to the household" search field
@@ -46,24 +46,8 @@ To add a second person, such as a spouse or child, to the Household
 3. For children and other household members who should not be listed as addressees, check all three boxes under "Exclude from" (Household Name, Formal Greeting, Informal Greeting)
 4. Click Save
 
-ADD CONTACT TO EXISTING ORGANIZATION
-This is only for contacts who should be affiliated exclusively with a business – i.e. they aren’t an individual donor
-Search for existing organization
-Scroll down to “Contacts”
-Click “New Contacts”
-Add individual to the organization with appropriate info (use work email and work phone, etc)
-If organization info is already in record, the address should autopopulate
+***
 
-AFFILATE CONTACT TO EXISTING ORGANIZATION
-If a contact already exists with an individual record – i.e. they are an individual donor – you’ll want to affiliate them with an organization instead
-Find the contact
-Scroll down to “Organizational Affiliations”
-Choose “New Affiliation”
-Type Organization name
-For Role, type Employee
-Save
-
- 
 ## Creating Accounts
 
 ### Add new Account
