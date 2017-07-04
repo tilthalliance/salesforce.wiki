@@ -1,7 +1,10 @@
 **[Wiki Home](https://github.com/tilthalliance/salesforce/wiki)**
 
-**Salesforce Basics**
-* [Glossary](https://help.salesforce.com/articleView?id=glossary.htm&language=en&type=0) (external link)
+**Salesforce Help** (external links)
+* [Navigate Salesforce Tabs](https://help.salesforce.com/articleView?id=user_alltabs.htm&type=0)
+* [Global Search](https://help.salesforce.com/articleView?id=basics_search_records.htm&type=0&language=en_US)
+* [Tips for New Users](https://help.salesforce.com/articleView?id=basics_intro_tips_new_users.htm&type=0)
+* [Glossary](https://help.salesforce.com/articleView?id=glossary.htm&language=en&type=0)
 
 **Adding and Editing Records**
 * [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts)
