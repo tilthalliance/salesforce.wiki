@@ -4,7 +4,7 @@
 
 * For mailing state or province, use two-letter state and province abbreviations: `WA`, `BC`
 
-* Include the country only if the address is outside of the United States.
+* Include the country only if the address is outside of the United States
 
 [Street Suffix Abbreviations](https://pe.usps.com/text/pub28/28apc_002.htm)  
 [Secondary Unit Designators](https://pe.usps.com/text/pub28/28apc_003.htm)  
