@@ -1,6 +1,6 @@
 # Contacts and Accounts
 
-This guide outlines Contact and Account objects in Salesforce, which represent people and organizations that have a relationship with Tilth Alliance. Also included is information on creating links between people and organizations through the Household and Affiliation objects.
+This guide outlines Contact and Account objects in Salesforce, which represent people and organizations that have a relationship with Tilth Alliance. Also included is information on creating links between people and organizations through the Household, Relationship, and Affiliation objects.
 
 Note that Tilth Alliance uses the Nonprofit Success Pack (NPSP) with a One-to-One account model. This data structure means that objects are linked in a specific way that may differ from other Salesforce instances you may be aware of. Learn more about the Account Model [here](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model).
 
@@ -8,8 +8,14 @@ Note that Tilth Alliance uses the Nonprofit Success Pack (NPSP) with a One-to-On
 
 * [Global Search](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#global-search)
 * [Contacts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#contacts)
+    * [Adding new Contacts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#adding-new-contacts)
+    * [Editing Contact mailing address](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#editing-contact-mailing-address)
 * [Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#accounts)
+    * [Adding new Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#adding-new-accounts)
 * [Linking Records](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#linking-records)
+    * [Managing Households](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#managing-households)
+    * [Managing Relationships](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#managing-relationships)
+    * [Managing Affiliations](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#managing-affiliations)
 
 ## Global Search
 
@@ -55,7 +61,7 @@ Each Contact in Salesforce represents an individual person. Contacts have a corr
 
 ### Editing Contact mailing address
 
-When updating a Contact's mailing address, do so from the associated Household record. Salesforce will automatically push address updates from the Household record to all associated Contacts, but will not update the Household record when editing the address on the Contact record.
+When updating a Contact's mailing address, do so from the associated Household record. Salesforce will automatically push address updates from the Household record to all associated Contacts, but will not update the Household record when editing the address on the Contact record. (See "Editing household addresses" under [Managing Households](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#managing-households))
 
 ## Accounts
 
