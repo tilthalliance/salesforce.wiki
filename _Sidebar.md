@@ -8,6 +8,7 @@
 
 **Adding and Editing Records**
 * [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts)
+* [Volunteer Coordination](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Coordination)
 
 **Additional Information**
 * [NPSP Account Model](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model)
