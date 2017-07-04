@@ -8,4 +8,4 @@
 
 **Additional Information**
 * [NPSP Account Model](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model)
-* [Address Normalization](https://github.com/tilthalliance/salesforce/wiki/Appendix-A:-Address-Normalization)
+* [Address Normalization](https://github.com/tilthalliance/salesforce/wiki/Address-Normalization)
