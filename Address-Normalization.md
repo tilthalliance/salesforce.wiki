@@ -4,6 +4,8 @@
 
 * For mailing state or province, use two-letter state and province abbreviations: `WA`, `BC`
 
+* Do not include the four-digit extension for US Zip Codes
+
 * Include the country only if the address is outside of the United States
 
 [Street Suffix Abbreviations](https://pe.usps.com/text/pub28/28apc_002.htm)  
