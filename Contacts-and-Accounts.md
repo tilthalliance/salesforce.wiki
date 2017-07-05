@@ -38,8 +38,10 @@ Each Contact in Salesforce represents an individual person. Contacts have a corr
 1. Always begin by using the global search field to identify any potential matches from existing records
 1. Click the "Contacts" tab in the top navigation bar
 1. Click the "New" button
-1. Enter as much of the following information as known (full name and at least one form of contact information or an affiliation are required):
+1. Enter as much of the following information as known (full name is required, and at least one form of contact information or an affiliation is preferred):
     1. First Name
+        * Enter only an individual name, not the names of any related contacts. See [Managing Households](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#managing-households), below, for details on adding household members such as a spouse or children.
+        * Do not enter businesses or organizations as Contacts. See [Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#accounts), below, for instructions on adding or editing businesses and organizations.
     1. Last Name
     1. Primary Affiliation, if applicable (this will create an Affiliation record, see below)
     1. Phone number
@@ -52,7 +54,8 @@ Each Contact in Salesforce represents an individual person. Contacts have a corr
          1. Mailing Street (avoid punctuation)
          1. Mailing City
          1. Mailing State/Province (use two-letter state abbreviations)
-         1. Mailing Zip/Postal Code
+         1. Mailing Zip/Postal Code (do not include four-digit extension)
+         1. Mailing Country (include only if outside the US)
 1. Scroll to the top of the page and click the "Save" button
 1. Review that Salesforce automatically:
     1. Created an Account record with the individual's name
@@ -65,14 +68,14 @@ When updating a Contact's mailing address, do so from the associated Household r
 
 ## Accounts
 
-The Account object serves two purposes in Salesforce. 1) it create an invisible link between Contacts and Opportunities (see note above about Account Models); and 2) Accounts are used to manage organizational records. This section refers the second use of Accounts in Salesforce.
+An Account may serve one of two purposes in Salesforce. 1) it creates an invisible link between Contacts and Opportunities (more information [here](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model)); and 2) Accounts are used to manage business and organizational records. This section refers the second use of Accounts in Salesforce.
 
 ### Adding new Accounts
 
 1. Always begin by using the global search field to identify any potential matches from existing records
 1. Click the "Accounts" tab in the top navigation bar
 1. Click the "New" button
-1. Enter as much of the following information as known (organization name and at least one additional point of reference are required):
+1. Enter as much of the following information as known:
     1. Account name (the name of the organization)
     1. Type (choose the best match from the dropdown menu)
     1. Primary Contact, if applicable (this will create an Affiliation record, see below)
@@ -84,13 +87,14 @@ The Account object serves two purposes in Salesforce. 1) it create an invisible 
          1. Billing Street (avoid punctuation)
          1. Billing City
          1. Billing State/Province (use two-letter state abbreviations)
-         1. Billing Zip/Postal Code
+         1. Billing Zip/Postal Code (do not include four-digit extension)
+         1. Billing Country (include only if outside the US)
     1. Description (include any alternate business names or widely-applicable notes)
 1. Scroll to the top of the page and click the "Save" button
 
 ## Linking Records
 
-Contacts can be linked to other Contacts either through the Household object (for spouses and other individuals who share the same address), or through a Relationship record (to note relationships between siblings, parents and adult children, business partners, etc.)
+Contacts can be linked to other Contacts either through a Household record (for spouses and other individuals who constitute a household), or a Relationship record (to note relationships between siblings, parents and adult children, business partners, etc.)
 
 Contacts are linked to organizational Accounts through the Affiliation object. _(Contacts should only be linked to other Accounts through the Affiliation object, not by editing the Account field that appears on a Contact record. See note above about Account Models.)_  
 
@@ -106,6 +110,7 @@ Contacts are linked to organizational Accounts through the Affiliation object. _
         1. Review the first and last name
         1. Click "New Contact"
 1. For children and other household members who should not be listed as addressees, check all three boxes under "Exclude from" (Household Name, Formal Greeting, and Informal Greeting)
+1. Under Household Details, allow the default "Auto" option for all household naming unless there is a definite reason to vary, which will be rare.
 1. To ensure the address matches for all Contacts within a Household
     1. Click "Change Address" under Household Address
     1. Select the appropriate address from the list of options
@@ -122,13 +127,14 @@ When updating a Contact's mailing address, do so from the associated Household r
          1. Street (avoid punctuation)
          1. City
          1. State (use two-letter state abbreviations)
-         1. Postal Code
+         1. Postal Code (do not include four-digit extension)
+         1. Country (include only if outside the US)
 1. Click "Set Address"
 1. Click "Save"
 
 ### Managing Relationships
 
-The Relationships object links Contacts who are not part of the same household (e.g. siblings, parents and adult children, business partners, etc.) To create or edit a Relationship record:
+The Relationships object may be used to link Contacts who are not part of the same household (e.g. siblings, parents and adult children, business partners, etc.), or to clarify the relationship between members of a Household (e.g. unmarried partners, children living with their parents, etc.). To create or edit a Relationship record:
 
 1. Ensure both people have Salesforce records, creating new Contact records as necessary 
 1. Access the Contact record for one of the people to be linked
