@@ -1,3 +1,5 @@
+`Note: This guide may contain outdated or incomplete information. Please contact a Salesforce Administrator with any questions.`
+
 # Volunteer Coordination in Salesforce
 
 This guide documents how Tilth Alliance is currently using Saslesforce, and the Volunteers for Salesforce App, to manage volunteer positions and internships, communicate and track interested volunteers, and track volunteer and intern hours.
