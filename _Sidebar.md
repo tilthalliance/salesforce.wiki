@@ -8,6 +8,7 @@
 
 **Adding and Editing Records**
 * [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts)
+* [Contact Reports](https://github.com/tilthalliance/salesforce/wiki/Contact-Reports)
 * [Volunteer Coordination](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Coordination)
 * [Gift Processing: In-Kind Gifts](https://github.com/tilthalliance/salesforce/wiki/In-Kind-Gifts)
 
