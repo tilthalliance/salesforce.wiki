@@ -12,6 +12,9 @@
 * [Volunteer Coordination](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Coordination)
 * [Gift Processing: In-Kind Gifts](https://github.com/tilthalliance/salesforce/wiki/In-Kind-Gifts)
 
+**Data Processes**
+* [Creating Email Lists](https://github.com/tilthalliance/salesforce/wiki/Creating-Email-Lists)
+
 **Additional Information**
 * [NPSP Account Model](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model)
 * [Address Normalization](https://github.com/tilthalliance/salesforce/wiki/Address-Normalization)
