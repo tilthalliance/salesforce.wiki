@@ -12,6 +12,7 @@ Note that Tilth Alliance uses the Nonprofit Success Pack (NPSP) with a One-to-On
     * [Editing Contact mailing address](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#editing-contact-mailing-address)
 * [Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#accounts)
     * [Adding new Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#adding-new-accounts)
+    * [Account Hierarchy](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#account-hierarchy)
 * [Linking Records](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#linking-records)
     * [Managing Households](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#managing-households)
     * [Managing Relationships](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#managing-relationships)
@@ -79,7 +80,7 @@ An Account may serve one of two purposes in Salesforce. 1) it creates an invisib
     1. Account name (the name of the organization)
     1. Type (choose the best match from the dropdown menu)
     1. Primary Contact, if applicable (this will create an Affiliation record, see below)
-    1. Parent Account, if applicable (e.g. `Microsoft` as the parent for `Microsoft Matching Gifts Program`)
+    1. Parent Account, if applicable (see [Account Hierarchy](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#account-hierarchy), below)
     1. Phone (main line for the organization; direct lines should be entered on a Contact record)
     1. Email (organization-wide email; personal email should be entered on a Contact record)
     1. Website
@@ -91,6 +92,17 @@ An Account may serve one of two purposes in Salesforce. 1) it creates an invisib
          1. Billing Country (include only if outside the US)
     1. Description (include any alternate business names or widely-applicable notes)
 1. Scroll to the top of the page and click the "Save" button
+
+### Account Hierarchy
+
+For organizations where Tilth Alliance maintains relationships with multiple locations, divisions, subsidiaries, etc. An account hierarchy can be created to note the link between accounts while maintaining each relationship separately. To create an account hierarchy:
+
+1. Locate or create an Account record for both the parent account (e.g. `USDA`) and the subsidiary (e.g. `Local Food Promotion Program`) following the [Adding new Contacts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts#adding-new-contacts) instructions, above
+1. For the subsidiary Account, enter the Parent Account in the associated field and use the magnifying glass icon to bring up a list of search results
+1. Select the Account Name of the parent account
+1. Click the "Save" button
+
+To view an account hierarchy, click "[View Hierarchy]" next to the Account Name on an Account record.
 
 ## Linking Records
 
