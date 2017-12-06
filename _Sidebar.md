@@ -11,6 +11,7 @@
 * [Contact Reports](https://github.com/tilthalliance/salesforce/wiki/Contact-Reports)
 * [Volunteer Coordination](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Coordination)
 * [Gift Processing: In-Kind Gifts](https://github.com/tilthalliance/salesforce/wiki/In-Kind-Gifts)
+* [Gift Processing: Workplace Giving](https://github.com/tilthalliance/salesforce/wiki/Workplace-Giving)
 
 **Data Processes**
 * [Creating Email Lists](https://github.com/tilthalliance/salesforce/wiki/Creating-Email-Lists)
