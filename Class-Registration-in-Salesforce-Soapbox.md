@@ -1,6 +1,11 @@
-1. Set up Campaign record in Salesforce
-    1. Follow naming convention for class name (name merges into reminder email) [need to create naming conventions]
+## Set up Campaign record in Salesforce
+
+* Template at: `P:\Salesforce\Data Entry Projects\Templates\Class Campaign Import.xlsx`
+* DemandTools Scenario: `P:\Salesforce\Data Entry Projects\MassEffect Scenarios\Class Campaigns from Template.MExml`
+
+    1. Follow naming convention for class name (name merges into reminder email)
     1. Include Start Time for correct functionality of reminder emails
+
 1. Create Soapbox Event
     1. Attendee Info
         1. Enable Attendee Fields: Yes
