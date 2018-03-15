@@ -16,8 +16,14 @@ The metrics we currently track in Youth Ed:
 * Location
 * Zip code
 * Audience age
+    * Preschool
+    * Elementary
+    * Middle School
+    * High School
+    * Family
+    * Adult
 * Whether it is fee for service, contract or grant funded so we can search by funding source
-* Number snacks/meals served
+* Number snacks/meals served (make checkbox for meals served yes/no--auto count based on number of participants)
 * Pounds Harvested 
 * Total kids
 * Total adults
@@ -45,3 +51,4 @@ For learning garden work parties, we would want to track/generate reports on:
 
 For restoration work parties, some additional fields to track:
 * number trees, number shrubs, number groundcover planted, total number plants planted
+   * also total trees planted
