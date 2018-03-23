@@ -57,3 +57,9 @@ For fee-for-service events (classes):
 * number people who registered for the class (number of tickets)
 * number people who attended the class (tickets can be marked as "attended")
 * amount of revenue for the class (opportunities will need to be adjusted when there are discounts offered that don’t automatically reflect with the ticket purchase)
+
+
+Hi Tom, do you have a way for us to track community partners/relationships  on salesforce? We have to submit a community benefit report to parks semi annually so tracking meetings with partners including dates and brief meeting bullets would be super helpful and I know your a salesforce magician! 
+We can chat in person if that is easier for you.  I work in the desk directly adjacent to yours.
+Thanks
+Laura McGrath
