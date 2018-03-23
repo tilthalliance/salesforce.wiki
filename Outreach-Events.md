@@ -52,3 +52,8 @@ For learning garden work parties, we would want to track/generate reports on:
 For restoration work parties, some additional fields to track:
 * number trees, number shrubs, number groundcover planted, total number plants planted
    * also total trees planted
+
+For fee-for-service events (classes):
+* number people who registered for the class (number of tickets)
+* number people who attended the class (tickets can be marked as "attended")
+* amount of revenue for the class (opportunities will need to be adjusted when there are discounts offered that don’t automatically reflect with the ticket purchase)
