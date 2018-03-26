@@ -13,6 +13,7 @@
 1. Associate the Soapbox Event with the Salesforce Campaign
 
 Reminder emails are sent through Salesforce as defined by the "Class reminder email" process in Process Builder
-* First reminder 14 days before the class start date
 * Final reminder 4 days before the class start date
 * Limited to "Education - Adult Core" campaign types
+
+This report (https://tilth.my.salesforce.com/00O2A000007Y5Qc ) includes the first and last name of the “Ticket Holder” as well as the full name of the “Purchaser.” You can access the ticket using the link in the far right column. From there, if you scroll down to the “Ticket Holder Information” section you can edit the first and last name of the ticket holder.
