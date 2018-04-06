@@ -1,6 +1,6 @@
 # Constituent Contact Reports
 
-Contact reports are used to note meetings, calls, emails, etc. with Tilth Alliance constituents including donors, grantors, volunteers and program participants. We track contact reports through Activity records, which can be linked to a contact and related to one additional record (organizational account, opportunity, grant deliverable, etc.).
+Contact reports are used to note meetings, calls, emails, etc. with Tilth Alliance constituents including donors, grantors, volunteers and program participants. We track contact reports through Activity records, which can be linked to up to 50 contacts and related to one additional record (organizational account, opportunity, grant deliverable, etc.).
 
 ## Create a new Activity
 
