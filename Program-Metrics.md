@@ -1,0 +1,52 @@
+# Tracking Program Metrics through Salesforce Campaigns
+
+At its simplest, a Campaign in Salesforce is a list of people. Depending on the type of list, additional information can be noted, including revenue earned through a particular class, number of volunteer hours contributed through a work party, the location of a workshop, etc. With additional customization, Campaigns in Salesforce can also track metrics specific to Tilth Alliance programs, including pounds of food harvested, number of meals served, and the number and type of plants planted.
+
+The information that appears in a Campaign will depend on the Campaign Record Type. For program metrics, the record type might be:
+* **Volunteer Campaign**: used to track volunteer metrics through the Volunteers for Salesforce App
+* **Soapbox Registration**: used to track participation metrics for pre-registered events through integration with Soapbox
+* **Outreach Events**: used to track participation metrics in events that are not pre-registered
+
+This guide will review how to create and manage metrics in the above Campaign Record Types, focusing primarily on the Outreach Events record type.
+
+### Table of Contents
+* Overview of Tilth Alliance Program Metrics
+* Creating a Campaign
+* Community Benefit Reporting
+
+## Overview of Tilth Alliance Program Metrics
+
+Organization-wide metrics include (as applicable):
+* Program Type
+* Topics Covered
+* Event Details:
+  * Scheduled Time
+  * Duration (hours)
+  * Site/School (school, partner organization, etc.)
+  * Program Location
+* Participant Demographics:
+  * Number of Participants
+  * Audience Age
+  * Youth Participants (and Youth Participation Hours)
+* Program Impact:
+  * Pounds of Food Harvested
+  * Number of Meals Served
+  * Number and Type of Plants Planted
+
+Data fields within an Outreach Event campaign correspond to each of the above, and with accurate and timely data entry, a report can easily be pulled to return a summary of metrics based on a specific time period, location, program type, etc.
+
+In addition, other metrics are tracked specifically through Volunteer Campaigns and Soapbox Registration, including:
+* Number of volunteers
+* Volunteer hours
+* Number of class registrants
+* Number of class participants (how many people attended)
+* Class revenue
+* Scholarships granted _(not yet functional)_
+
+## Creating a Campaign
+
+# Community Benefit Reporting
+Hi Tom, do you have a way for us to track community partners/relationships  on salesforce? We have to submit a community benefit report to parks semi annually so tracking meetings with partners including dates and brief meeting bullets would be super helpful and I know your a salesforce magician! 
+We can chat in person if that is easier for you.  I work in the desk directly adjacent to yours.
+Thanks
+Laura McGrath
