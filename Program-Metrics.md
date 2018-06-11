@@ -1,4 +1,12 @@
-# Tracking Program Metrics through Salesforce Campaigns
+**_This guide will review how to create and manage program metrics in Salesforce using the Campaign object, as well as creating notes for community benefit reporting._**
+
+### Table of Contents
+* [Tracking Program Metrics through Salesforce Campaigns](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#tracking-program-metrics-through-salesforce-campaigns)
+* [Overview of Tilth Alliance Program Metrics](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#overview-of-tilth-alliance-program-metrics)
+* [Creating a Campaign](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#creating-a-campaign)
+* [Community Benefit Reporting](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#community-benefit-reporting)
+
+## Tracking Program Metrics through Salesforce Campaigns
 
 At its simplest, a Campaign in Salesforce is a list of people. Depending on the type of list, additional information can be noted, including revenue earned through a particular class, number of volunteer hours contributed through a work party, the location of a workshop, etc. With additional customization, Campaigns in Salesforce can also track metrics specific to Tilth Alliance programs, including pounds of food harvested, number of meals served, and the number and type of plants planted.
 
@@ -6,13 +14,6 @@ The information that appears in a Campaign will depend on the Campaign Record Ty
 * **Volunteer Campaign**: used to track volunteer metrics through the Volunteers for Salesforce App
 * **Soapbox Registration**: used to track participation metrics for pre-registered events through integration with Soapbox
 * **Outreach Events**: used to track participation metrics in events that are not pre-registered
-
-This guide will review how to create and manage metrics in the above Campaign Record Types, focusing primarily on the Outreach Events record type.
-
-### Table of Contents
-* Overview of Tilth Alliance Program Metrics
-* Creating a Campaign
-* Community Benefit Reporting
 
 ## Overview of Tilth Alliance Program Metrics
 
