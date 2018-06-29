@@ -9,12 +9,17 @@
 **Adding and Editing Records**
 * [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts)
 * [Contact Reports](https://github.com/tilthalliance/salesforce/wiki/Contact-Reports)
-* [Volunteer Coordination](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Coordination)
 * [Gift Processing: In-Kind Gifts](https://github.com/tilthalliance/salesforce/wiki/In-Kind-Gifts)
 * [Gift Processing: Workplace Giving](https://github.com/tilthalliance/salesforce/wiki/Workplace-Giving)
 
+**Volunteer Coordination**
+* [Volunteer Hours](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Hours)
+* [Class Assistants](https://github.com/tilthalliance/salesforce/wiki/Volunteers:-Class-Assistants)
+* [Volunteer Coordination](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Coordination) _old guide_
+
 **Data Processes**
 * [Creating Email Lists](https://github.com/tilthalliance/salesforce/wiki/Creating-Email-Lists)
+* [Updating Volunteers from Orientation](https://github.com/tilthalliance/salesforce/wiki/Updating-Volunteers-from-Orientation)
 
 **Additional Information**
 * [NPSP Account Model](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model)
