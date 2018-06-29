@@ -30,3 +30,5 @@
     * For volunteers who registered online, **Status** will automatically show up as Confirmed. Change to Completed, No Show (of they didn’t show up) or Cancelled (if the shift itself was cancelled).
 1. Update **Number of Volunteers** if they brought additional volunteers with them who did not otherwise sign-up (can be helpful for families or large groups if we did not get individual sign-in information)
 1. Click **Save** or **Save & Close** at the top of the screen.
+
+:rainbow:
