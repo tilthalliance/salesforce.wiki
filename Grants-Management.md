@@ -79,3 +79,8 @@ After saving a grant, additional details can be tracked through related objects,
 Similar to grant opportunities, specific fields exist on an account record to note grantmaking information as applicable.
 * Funding Focus
 * Grantmaker
+
+## Additional Resources
+:computer: [Salesforce Product Documentation: "Create and Manage Grants"](https://powerofus.force.com/kA080000000CzYA)
+
+:thumbsup: [Salesforce Best Practices: "Getting Started: Soliciting and Managing Grants with Salesforce + NPSP"](https://powerofus.force.com/kA3800000004K8J)
