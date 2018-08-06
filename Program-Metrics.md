@@ -1,14 +1,14 @@
-**_This guide will review how to create and manage program metrics in Salesforce using the Campaign object, as well as creating notes for community benefit reporting._**
+**_This guide will review how to create and manage program metrics in Salesforce using the Campaign and Work Log objects, as well as creating notes for community benefit reporting._**
 
 ### Table of Contents
-* [Tracking Program Metrics through Salesforce Campaigns](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#tracking-program-metrics-through-salesforce-campaigns)
+* [Tracking Program Metrics through Salesforce](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#tracking-program-metrics-through-salesforce)
 * [Overview of Tilth Alliance Program Metrics](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#overview-of-tilth-alliance-program-metrics)
 * [Creating a Campaign](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#creating-a-campaign)
 * [Community Benefit Reporting](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#community-benefit-reporting)
 
-## Tracking Program Metrics through Salesforce Campaigns
+## Tracking Program Metrics through Salesforce
 
-At its simplest, a Campaign in Salesforce is a list of people. Depending on the type of list, additional information can be noted, including revenue earned through a particular class, number of volunteer hours contributed through a work party, the location of a workshop, etc. With additional customization, Campaigns in Salesforce can also track metrics specific to Tilth Alliance programs, including pounds of food harvested, number of meals served, and the number and type of plants planted.
+At its simplest, a Campaign in Salesforce is a list of people. Depending on the type of list, additional information can be noted, including revenue earned through a particular class, number of volunteer hours contributed through a work party, the location of a workshop, etc. Work Logs are a separate but related object, where additional, Tilth Alliance specific metrics can be tracked, including pounds of food harvested, number of meals served, and the number and type of plants planted.
 
 The information that appears in a Campaign will depend on the Campaign Record Type. For program metrics, the record type might be:
 * **Volunteer Campaign**: used to track volunteer metrics through the Volunteers for Salesforce App
@@ -34,7 +34,7 @@ Organization-wide metrics include (as applicable):
   * Number of Meals Served
   * Number and Type of Plants Planted
 
-Data fields within an Outreach Event campaign correspond to each of the above, and with accurate and timely data entry, a report can easily be pulled to return a summary of metrics based on a specific time period, location, program type, etc.
+Data fields within an Outreach Event campaign (for topics covered and participation rates) and Work Logs (for program impact) correspond to each of the above, and with accurate and timely data entry, a report can easily be pulled to return a summary of metrics based on a specific time period, location, program type, etc.
 
 In addition, other metrics are tracked specifically through Volunteer Campaigns and Soapbox Registration, including:
 * Number of volunteers
