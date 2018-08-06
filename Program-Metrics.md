@@ -4,6 +4,7 @@
 * [Tracking Program Metrics through Salesforce](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#tracking-program-metrics-through-salesforce)
 * [Overview of Tilth Alliance Program Metrics](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#overview-of-tilth-alliance-program-metrics)
 * [Creating a Campaign](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#creating-a-campaign)
+* [Creating a Work Log](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#creating-a-work-log)
 * [Community Benefit Reporting](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics#community-benefit-reporting)
 
 ## Tracking Program Metrics through Salesforce
@@ -46,7 +47,12 @@ In addition, other metrics are tracked specifically through Volunteer Campaigns 
 
 ## Creating a Campaign
 
+## Creating a Work Log
+
+Work Logs can be created from a Campaign object, Volunteer Shift, or independently from the Work Log tab in Salesforce. When creating a work log from a Campaign or Volunteer Shift, the log will automatically be associated with the corresponding event, and certain information (number of class participants, number of volunteers) will be pulled from the associated object. Each Work Log may be associated with one Campaign and/or one Volunteer Shift. Campaigns and Volunteer Shifts may have multiple Work Logs.
+
 # Community Benefit Reporting
+
 Hi Tom, do you have a way for us to track community partners/relationships  on salesforce? We have to submit a community benefit report to parks semi annually so tracking meetings with partners including dates and brief meeting bullets would be super helpful and I know your a salesforce magician! 
 We can chat in person if that is easier for you.  I work in the desk directly adjacent to yours.
 Thanks
