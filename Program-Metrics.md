@@ -47,6 +47,26 @@ In addition, other metrics are tracked specifically through Volunteer Campaigns 
 
 ## Creating a Campaign
 
+A new campaign should be created for each outreach event, community meeting, or other public activity not otherwise captured in Salesforce through existing class registrations or volunteer shifts.
+
+1. In Salesforce, click the "Campaigns" tab from the upper navigation menu
+1. Check to see if the event has already been created by clicking "Recently Viewed" and selecting "Outreach Events" as the list view. This will show a list of all outreach events as well as date, status and location.
+1. If the event does not already exist, click the "New" button to the upper right.
+1. Select "Outreach Events" as the record type, then click "Next."
+1. Fill in as much information as you have about the event:
+    1. Campaign Name: A descriptive name for the event or activity.
+    1. Active: Check box once the event has been confirmed.
+    1. Topic(s) Covered: Select as many topics as applicable that the event covers (control+click to select multiple topics).
+    1. Type: Select the option that best describes what type of event this represents.
+    1. Status: Select the option that best describes the status of the event.
+    1. Parent Campaign: Leave blank. This field may be used in the future to create hierarchy within campaigns.
+    1. Start Date and Time
+    1. End Date and Time
+    1. Site/School: Lookup the account record for where the event took place.
+    1. Location: This information will auto-populate with the location information from the associated site/school, or can be overridden with different location information.
+    1. Description: A brief description about the event or activity. Include information that will be useful to future program managers in understanding the work that happened through this event.
+    1. Review all information and click "Save."
+
 ## Creating a Work Log
 
 Work Logs can be created from a Campaign object, Volunteer Shift, or independently from the Work Log tab in Salesforce. When creating a work log from a Campaign or Volunteer Shift, the log will automatically be associated with the corresponding event, and certain information (number of class participants, number of volunteers) will be pulled from the associated object. Each Work Log may be associated with one Campaign and/or one Volunteer Shift. Campaigns and Volunteer Shifts may have multiple Work Logs.
