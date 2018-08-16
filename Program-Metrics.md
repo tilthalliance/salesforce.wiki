@@ -30,10 +30,14 @@ Organization-wide metrics include (as applicable):
   * Number of Participants
   * Audience Age
   * Youth Participants (and Youth Participation Hours)
+  * Number of families receiving GFB (total and unduplicated)
 * Program Impact:
   * Pounds of Food Harvested
   * Number of Meals Served
   * Number and Type of Plants Planted
+  * Number of GFB distributed
+  * Number of sites with GFB distribution
+  * Spending with local farms
 
 Data fields within an Outreach Event campaign (for topics covered and participation rates) and Work Logs (for program impact) correspond to each of the above, and with accurate and timely data entry, a report can easily be pulled to return a summary of metrics based on a specific time period, location, program type, etc.
 
