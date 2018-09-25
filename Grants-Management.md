@@ -38,6 +38,8 @@ The editing view allows you to quickly enter details about the grant itself. Fie
 * Primary Contact: When known, lookup the Contact record for Tilth's primary contact at the granting organization
 * Amount: When first creating a grant record, include the ask amount here; once awarded, change to the actual award amount
 * Close Date: When first creating a grant record, list the ask date; once awarded, change to the grantor decision date
+   * _Note: Use of this field should be standardized to better keep track of grant lifecycle. Suggestion is to set close date simply as the projected or actual decision date._
+   * _Ask date should be used to drive fundraising schedule._
 * Description: May be used to include additional details about a grant
 * Stage: Select the appropriate grant stage and update accordingly
 * Probability (%): Automatically set based on the selected stage
