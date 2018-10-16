@@ -26,3 +26,7 @@
    9. It usually takes it a while to create the list and says it will email when done, you have to wait a little while before the list is created and populated with your contacts but you can click “Return Home” and it will work in the background
    10. You can delete previous “Enews Master – [date]”s when you’re done creating a new one since they are just duplicates of the new list with outdated contacts
 3. **Sending your email** – once your list is created, you are ready to send your email. When it asks what list you want to use, remember not to use the standard “Master List (All Members)” one because it won’t allow for full tracking in Salesforce. Instead, find the “Enews Master – [date]” list that you just created and send.
+
+# Additional Resources
+
+* 🖥 [Create Deduplicated Mailing Lists from a Campaign](https://powerofus.force.com/articles/Resource/NPSP-Create-Mailing-Lists)
