@@ -3,7 +3,7 @@
 _This guide outlines the steps to add workplace and matching gifts (such as those through Benevety) into Salesforce._
 
 ## Employee Gift
-_Start by entering information for the original gift from the donation documentation. Do not include the amount for any employer matching._
+_Start by entering information for the original gift from the donation documentation. Do not include the amount for any employer matching. Do not enter $0 donations; those donations may already be recorded in Salesforce._
 
 1. Search for the donor who initiated the original gift using the global search field
 1. Select the appropriate **Contact** from the search results
@@ -17,12 +17,12 @@ _Start by entering information for the original gift from the donation documenta
    1. **Account Name** should automatically populate with the donor name
    1. Enter the contact name in the **Primary Contact** field
    1. Enter the **Amount** of the employee's contribution (not including the employer match)
-   1. For **Close Date**, enter the date of the gift distribution, regardless of the original donation date
+   1. For **Close Date**, enter the date of donation (not the distribution date)
    1. Select `Closed` as the **Stage**
    1. Select `Unrestricted` as the **Donor Designation** unless a restriction is otherwise noted in the donation documentation, in which case select the appropriate restriction from the menu
    1. Enter `Employee Giving` as the **Primary Campaign Source**
    1. If indicated in the donation documentation, select **Anonymous Donation**
-   1. Enter "Benevity disbursement ID ###" in the **Description** field (replacing ### with the actual disbursement ID)
+   1. Enter "Benevity disbursement ID ###" in the **Description** field (replacing ### with the actual disbursement ID), along with any donor comments from the disbursement report
    1. Enter Matching Gift Information on the original donation opportunity record
         1. Enter the name of the **Matching Gift Employer**
         1. Search for the corresponding **Matching Gift Account**
@@ -49,7 +49,7 @@ _Once the employee gift has been entered, any resulting employer match can be cr
     1. Enter the **Amount **of the employer match (not including the original donation)
     1. For **Close Date**, enter the distribution date, regardless of the original donation date
     1. Select `Unrestricted` as the **Donor Designation** unless a restriction is otherwise noted in the donation documentation, in which case select the appropriate restriction from the menu
-    1. Enter "Benevity disbursement ID ###" in the **Description** field (replacing ### with the actual disbursement ID)
+    1. Enter "Benevity disbursement ID ###" in the **Description** field (replacing ### with the actual disbursement ID), along with any match notes from the disbursement report
     1. Enter `Matching Gifts` as the **Primary Campaign Source**
     1. Select `Closed` as the **Stage**
     1. Click "Save"
