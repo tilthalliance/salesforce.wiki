@@ -1,3 +1,5 @@
+## V4S Kiosk User Guide
+
 _This guide outlines the steps to access and use V4S Kiosk, a tool that allows volunteers to check-in or sign-up for a volunteer shift via an iPad App and which logs those volunteer hours directly into Salesforce._
 
 ### Login
@@ -32,3 +34,9 @@ After a volunteer checks in, the green "Checkin" button turns to a blue button t
 
 ### Procedural Notes
 Volunteer hours will be totaled and the status updated to "Complete" through an overnight process. Please log out of the V4S Kiosk app at the end of the day to ensure overnight processes complete correctly. To log out, tap the ☰ menu button (you may need to tap "Go back" first) then Log out. Return the iPad to the office and plug in to the charger.
+
+***
+
+Online version available at <https://github.com/tilthalliance/salesforce/wiki/V4S-Kiosk>
+
+Last updated: 1/20/2019
