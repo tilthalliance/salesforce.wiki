@@ -37,6 +37,6 @@ Volunteer hours will be totaled and the status updated to "Complete" through an 
 
 ***
 
-Online version available at <https://github.com/tilthalliance/salesforce/wiki/V4S-Kiosk>
+_Last updated: 1/30/2019_
 
-Last updated: 1/20/2019
+<https://github.com/tilthalliance/salesforce/wiki/V4S-Kiosk>
