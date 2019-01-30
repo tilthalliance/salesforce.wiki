@@ -1,13 +1,13 @@
 _This guide outlines the steps to access and use V4S Kiosk, a tool that allows volunteers to check-in or sign-up for a volunteer shift via an iPad App and which logs those volunteer hours directly into Salesforce._
 
 ### Login
-iPad Passcode: _____________________
+iPad Passcode:
 
-App Key: ____________________________
+App Key:
 
-Email ID: ____________________________
+Email ID:
 
-Password: __________________________
+Password:
 
 ### App Navigation
 On login, the app displays jobs and shifts for the current day. Tapping on the ☰ menu button in the upper left brings up additional options to view all volunteers signed up for today, or register a new volunteer who is not already in Salesforce (see "Adding New Volunteers" section, below). From the jobs and shifts screen, tap the yellow :busts_in_silhouette: button to access the check-in and sign-up screen for the given shift.
