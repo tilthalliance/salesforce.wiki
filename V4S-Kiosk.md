@@ -38,4 +38,3 @@ Volunteer hours will be totaled and the status updated to "Complete" through an 
 ***
 
 _Last updated: 1/30/2019_
-
