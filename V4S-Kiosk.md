@@ -1,4 +1,4 @@
-## V4S Kiosk User Guide
+# V4S Kiosk User Guide
 
 _This guide outlines the steps to access and use V4S Kiosk, a tool that allows volunteers to check-in or sign-up for a volunteer shift via an iPad App and which logs those volunteer hours directly into Salesforce._
 
