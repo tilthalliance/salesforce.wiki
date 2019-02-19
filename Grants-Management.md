@@ -1,3 +1,50 @@
+# Grants and Contracts Management Process
+
+1. Prospective grants identified and recorded in Salesforce (Advancement)
+	* Periodic review of prospects at Management team meetings
+	* Follow lifecycle from prospecting through close
+	* Note funding priorities, deadlines, expected revenue
+2. LOI/Applications written and submitted (Advancement)
+	* Reviewed by program managers and ED before submission
+	* Update record in Salesforce with copy of application and expected notification date
+3. Grant notice received; documentation forwarded to Advancement
+4. Contract execution (Advancement)
+	1. Review contract with program managers and ED
+		* Ensure shared understanding of deliverables and requirements
+		* Assign project lead; decide who will submit reports
+	2. Collect requested signatures and any additional documentation
+	3. Return fully executed contract to funder
+5. Internal tracking (Advancement, FAA)
+	1. Create/update Opportunity record in Salesforce (Advancement)
+		* Create payment schedule
+		* Note and schedule reporting requirements
+		* Record login information for grant web portal as applicable
+		* Update grant period start and end dates
+		* Assign project lead/advancement lead
+		* Scan and attach executed contract and supporting documentation
+		* Assign sequential ID number for internal tracking
+	2.  File paper copy of executed contract (Administration Assistant)
+		* Include cover-sheet from Salesforce automated email alert
+		* Arrange alphabetically by funder
+		* Update table of contents with new grant ID number
+	3. Update FAA tools to facilitate contract billing as needed (FAA)
+		* Add Job to QuickBooks
+		* Update timecard template
+		* Update purchase order template
+		* Update travel reimbursement log
+6. Track expenses (FAA/Project Manager)
+	* Record and track income and expenses on an ongoing basis
+	* Pull monthly/quarterly grant and job budget reports from QuickBooks and share with program managers and Advancement
+	* Advancement updates Salesforce with payments received
+	* Project lead assesses budget performance
+7.  Submit invoices and status reports (Advancement, Program Manager)
+        * Project lead keeps track of outcomes and deliverables
+	* Project lead and Advancement lead regularly review upcoming reporting requirements as recorded in Salesforce
+	* FAA creates invoice and sends to Project lead for review
+	* Project lead compiles metrics and project narrative as requested
+	* Advancement or project lead completes report and submits to funder
+
+
 ## Managing grants in Salesforce
 The grants opportunity record type has a unique page layout and grant-specific fields designed specifically for tracking grant status, payment schedule, reporting requirements, documentation, etc.
 
