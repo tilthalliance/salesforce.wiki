@@ -9,18 +9,27 @@
 **Adding and Editing Records**
 * [Contacts and Accounts](https://github.com/tilthalliance/salesforce/wiki/Contacts-and-Accounts)
 * [Contact Reports and Activities](https://github.com/tilthalliance/salesforce/wiki/Activities)
-* [Gift Processing: Membership](https://github.com/tilthalliance/salesforce/wiki/Membership)
-* [Gift Processing: In-Kind Gifts](https://github.com/tilthalliance/salesforce/wiki/In-Kind-Gifts)
-* [Gift Processing: Workplace Giving](https://github.com/tilthalliance/salesforce/wiki/Workplace-Giving)
+
+**Gift Processing**
+* [Grants and Contracts](https://github.com/tilthalliance/salesforce/wiki/Grants-Management)
+* [Membership](https://github.com/tilthalliance/salesforce/wiki/Membership)
+* [In-Kind Gifts](https://github.com/tilthalliance/salesforce/wiki/In-Kind-Gifts)
+* [Workplace Giving](https://github.com/tilthalliance/salesforce/wiki/Workplace-Giving)
 
 **Volunteer Coordination**
+* [V4S Kiosk](https://github.com/tilthalliance/salesforce/wiki/V4S-Kiosk)
 * [Volunteer Hours](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Hours)
 * [Class Assistants](https://github.com/tilthalliance/salesforce/wiki/Volunteers:-Class-Assistants)
 * [Volunteer Coordination](https://github.com/tilthalliance/salesforce/wiki/Volunteer-Coordination) _old guide_
 
+**Programs**
+* [Class/Camp Registration](https://github.com/tilthalliance/salesforce/wiki/Class-Registration)
+* [Program Metrics](https://github.com/tilthalliance/salesforce/wiki/Program-Metrics)
+
 **Data Processes**
-* [Creating Email Lists](https://github.com/tilthalliance/salesforce/wiki/Creating-Email-Lists)
+* [Creating Mailing Lists](https://github.com/tilthalliance/salesforce/wiki/Creating-Mailing-Lists)
 * [Updating Volunteers from Orientation](https://github.com/tilthalliance/salesforce/wiki/Updating-Volunteers-from-Orientation)
+* [Data Usage](https://github.com/tilthalliance/salesforce/wiki/Data-Usage)
 
 **Additional Information**
 * [NPSP Account Model](https://github.com/tilthalliance/salesforce/wiki/NPSP-Account-Model)
