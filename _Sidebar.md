@@ -15,6 +15,7 @@
 * [Membership](https://github.com/tilthalliance/salesforce/wiki/Membership)
 * [In-Kind Gifts](https://github.com/tilthalliance/salesforce/wiki/In-Kind-Gifts)
 * [Workplace Giving](https://github.com/tilthalliance/salesforce/wiki/Workplace-Giving)
+* [Business Partnerships](https://github.com/tilthalliance/salesforce/wiki/Business-Partnerships)
 
 **Volunteer Coordination**
 * [V4S Kiosk](https://github.com/tilthalliance/salesforce/wiki/V4S-Kiosk)
