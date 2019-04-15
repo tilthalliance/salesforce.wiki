@@ -1,6 +1,6 @@
 ## Create Campaign
 
-Campaigns for Farm Field Trips should be created according to the following instructions to ensure email alerts are properly sent. Fields marked in **bold** are required for the email alert process to work correctly.
+Campaigns for Farm Field Trips and Service Learning visits should be created according to the following instructions to ensure email alerts are properly sent. Fields marked in **bold** are required for the email alert process to work correctly.
 
 1. In Salesforce, click the "Campaigns" tab from the upper navigation menu
 1. Check to see if the event has already been created by clicking "Recently Viewed" and selecting "Outreach Events" as the list view. This will show a list of all outreach events as well as date, status and location.
@@ -19,6 +19,7 @@ Campaigns for Farm Field Trips should be created according to the following inst
     1. **Site/School**: Lookup the account record for where the event took place.
     1. **Location:** This information will auto-populate with the location information from the associated site/school, or can be overridden with different location information.
     1. Description: A brief description about the event or activity. Include information that will be useful to future program managers in understanding the work that happened through this event.
+    1. **Audience Age**: Select the option that most closely represents the age group coming to the event.
     1. Review all information and click "Save."
 
 ## Add Primary Contact
