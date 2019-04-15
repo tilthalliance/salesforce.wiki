@@ -10,7 +10,7 @@ Campaigns for Farm Field Trips should be created according to the following inst
     1. Campaign Name: A descriptive name for the event or activity.
     1. Active: Check box once the event has been confirmed.
     1. Topic(s) Covered: Select as many topics as applicable that the event covers (control+click to select multiple topics).
-    1. **Type:** Select `Farm Tour`
+    1. **Type:** Select `Field Trip` or `Service Learning`
     1. Status: Select the option that best describes the status of the event.
     1. Parent Campaign: Leave blank. This field may be used in the future to create hierarchy within campaigns.
     1. **Staff Lead**
