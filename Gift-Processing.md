@@ -33,7 +33,7 @@
 1. Click the name of the file to access a preview.
 1. From the preview, click the down arrow at the top of the window and select "Edit File Details"
 1. Rename the file Title according to the following naming convention:
-   * [Last name/Company name on check] ([Donor last name if company name is included on check, as applicable]) Check #[check number] - [Date in YYYY-MM-DD format]
+   * [Last name/Company name on check] ([Donor last name if company name is included on check, as applicable]) Check #[check number] - [Check date in YYYY-MM-DD format]
    * Example from personal check: Smith Check #1234 - 2020-12-31
    * Example from donor-advised fund: Schwab Charitable (Smith) Check #1234 - 2020-12-31
    * Example from company check: Acme Insurance (Smith) Check #1234 - 2020-12-31
